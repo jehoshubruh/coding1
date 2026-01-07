@@ -1,0 +1,58 @@
+creates a struct data for the contestants
+
+START here
+
+    clears chat
+
+    creates a choice variable
+
+    displays contestants, displays choices
+
+    do this
+
+        asks user to choose
+
+        if choice is smaller or bigger than 0 or 4
+
+            displays error message
+
+        but if it's not 0
+
+            adds a score to selected contestant
+
+    as long as it's not 0
+
+
+
+    clears chat
+
+    displays all contestants' scores
+
+    creates a temp variable
+    creates a winner variable
+
+    loops through contestants' scores
+
+        if this contestant's score is smaller than the next
+
+            temp is now the next
+            the winner is now the next
+
+    creates a tie bool = false
+
+    loops through contestants' scores
+
+        if the winner has the same score and has a different name
+
+            if the tie is false
+
+                displays the winner
+                the tie is now true
+
+            adds a comma and then displays the name
+
+    if the tie is still false 
+
+        displays the winner
+
+END
